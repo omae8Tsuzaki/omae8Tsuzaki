@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=java,cpp,html)](https://skillicons.dev)
+
+### Tools
+
+[![Tools](https://skillicons.dev/icons?i=github,idea)](https://skillicons.dev)
+
 <!--
 **omae8Tsuzaki/omae8Tsuzaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
